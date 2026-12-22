@@ -1,0 +1,142 @@
+/* dacctal caelus / ffc-theme userChrome.css with horizontal tabs enabled and larger tabs, toolbar, and icons */
+
+/* Keep horizontal tabs visible, keep sidebar header clean */
+#sidebar-panel-header,
+#sidebar-header { display: none !important; }
+#sidebar-box {
+	padding-inline-start: 0px !important;
+	background-color: #0f0f0f !important;
+	border-inline-end: 1px solid #3b403c !important;
+}
+
+* { border-radius: 0px !important; }
+
+/* Override active lightweight theme with caelus / ffc-theme palette */
+:root,
+:root[lwtheme],
+:root[lwtheme-image],
+#main-window,
+#navigator-toolbox {
+	background-image: none !important;
+	background-color: #0f0f0f !important;
+	color: #f4decd !important;
+	--tab-min-height: 40px !important;
+	--toolbar-bgcolor: #1e1f1e !important;
+	--toolbar-color: #f4decd !important;
+	--lwt-accent-color: #0f0f0f !important;
+	--lwt-text-color: #f4decd !important;
+	--lwt-header-image: none !important;
+	--lwt-additional-images: none !important;
+	--toolbar-field-background-color: #0f0f0f !important;
+	--toolbar-field-color: #f4decd !important;
+	--toolbar-field-border-color: #3b403c !important;
+	--toolbar-field-focus-background-color: #0f0f0f !important;
+	--toolbar-field-focus-color: #f4decd !important;
+	--toolbarbutton-icon-fill: #f4decd !important;
+	--arrowpanel-background: #1e1f1e !important;
+	--arrowpanel-color: #f4decd !important;
+	--arrowpanel-border-color: #3b403c !important;
+	--sidebar-background-color: #0f0f0f !important;
+	--sidebar-text-color: #f4decd !important;
+	--sidebar-border-color: #3b403c !important;
+	--focus-outline-color: #ef934d !important;
+}
+
+#navigator-toolbox {
+	border-bottom: 1px solid #3b403c !important;
+}
+
+/* Larger horizontal tab bar & tabs styled in caelus */
+#TabsToolbar {
+	background-image: none !important;
+	background-color: #0f0f0f !important;
+	color: #f4decd !important;
+	min-height: 42px !important;
+}
+
+.tabbrowser-tab {
+	min-height: 40px !important;
+	font-size: 14px !important;
+}
+
+.tab-icon-image {
+	width: 18px !important;
+	height: 18px !important;
+}
+
+.tab-background {
+	margin-block: 2px !important;
+}
+
+.tab-background[selected="true"] {
+	background-color: #1e1f1e !important;
+	border: 1px solid #ef934d !important;
+	box-shadow: none !important;
+}
+
+.tab-close-button {
+	width: 22px !important;
+	height: 22px !important;
+	padding: 4px !important;
+}
+
+/* Larger navigation bar, URL bar, and toolbar icons */
+#nav-bar,
+#PersonalToolbar {
+	background-image: none !important;
+	background-color: #1e1f1e !important;
+	color: #f4decd !important;
+}
+
+#nav-bar {
+	min-height: 46px !important;
+	padding-block: 4px !important;
+}
+
+#nav-bar .toolbarbutton-1 {
+	--toolbarbutton-inner-padding: 8px !important;
+}
+
+#nav-bar .toolbarbutton-1 > .toolbarbutton-icon,
+#nav-bar .toolbarbutton-1 > .toolbarbutton-badge-stack > .toolbarbutton-icon {
+	transform: scale(1.15);
+}
+
+#urlbar-container {
+	min-height: 38px !important;
+}
+
+#urlbar {
+	min-height: 36px !important;
+	font-size: 15px !important;
+}
+
+#urlbar-background {
+	background-color: #0f0f0f !important;
+	border: 1px solid #3b403c !important;
+}
+
+#urlbar[focused="true"] > #urlbar-background {
+	border-color: #ef934d !important;
+	box-shadow: none !important;
+}
+
+#urlbar-input,
+.urlbarView {
+	color: #f4decd !important;
+}
+
+.urlbarView {
+	background-color: #1e1f1e !important;
+}
+
+.urlbarView-row[selected] {
+	background-color: #ef934d !important;
+	color: #0f0f0f !important;
+}
+
+#sidebar-splitter {
+	border-color: #3b403c !important;
+	background-color: #3b403c !important;
+	width: 1px !important;
+}
