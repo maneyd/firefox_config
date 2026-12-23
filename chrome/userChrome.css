@@ -158,3 +158,14 @@
 	background-color: var(--my-border) !important;
 	width: 1px !important;
 }
+
+/* Slightly larger window control buttons (minimize, maximize/restore, close) */
+.titlebar-button {
+	padding: 10px 14px !important;
+	min-width: 44px !important;
+	min-height: 44px !important;
+}
+
+.titlebar-button > .toolbarbutton-icon {
+	transform: scale(1.2);
+}
