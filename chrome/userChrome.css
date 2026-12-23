@@ -5,12 +5,12 @@
 :root,
 :root[lwtheme],
 :root[lwtheme-image] {
-	/* === COLOR SCHEME: Tokyo Night (edit these 5 values) === */
-	--my-bg:      #1a1b26;  /* window frame, tab bar, urlbar input bg */
-	--my-surface: #24283b;  /* main toolbar, active tab, popups */
-	--my-text:    #c0caf5;  /* text & icons */
-	--my-accent:  #7dcfff;  /* active tab border, urlbar focus, hover (cyan) */
-	--my-border:  #414868;  /* borders & dividers */
+	/* === COLOR SCHEME: Gruvbox Dark (edit these 5 values) === */
+	--my-bg:      #1d2021;  /* window frame, tab bar, urlbar input bg */
+	--my-surface: #282828;  /* main toolbar, active tab, popups */
+	--my-text:    #ebdbb2;  /* text & icons */
+	--my-accent:  #fabd2f;  /* active tab border, urlbar focus, hover (amber/yellow) */
+	--my-border:  #504945;  /* borders & dividers */
 }
 
 /* Keep horizontal tabs visible, keep sidebar header clean */

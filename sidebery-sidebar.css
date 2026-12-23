@@ -7,7 +7,7 @@
 #root.root {--general-border-radius: 0px;}
 
 .Tab[data-active="true"] .body {
-	border: 2px solid #7dcfffff !important;
+	border: 2px solid #fabd2fff !important;
 	border-radius: 0px;
 }
 
@@ -20,5 +20,5 @@
 }
 
 .NavigationBar .nav-item[data-active="true"] {
-	border: 1px solid #7dcfffff !important;
+	border: 1px solid #fabd2fff !important;
 }
