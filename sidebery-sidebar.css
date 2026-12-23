@@ -7,7 +7,7 @@
 #root.root {--general-border-radius: 0px;}
 
 .Tab[data-active="true"] .body {
-	border: 2px solid #ef944dff !important;
+	border: 2px solid #7dcfffff !important;
 	border-radius: 0px;
 }
 
